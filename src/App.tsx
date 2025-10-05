@@ -164,7 +164,7 @@ function App() {
           className="text-center py-8 text-gray-500 text-sm"
         >
           <div className="container mx-auto px-4">
-            <p>© 2025 MEMETURBO. 保留所有权利</p>
+            <p>© 2025 <a href='https://github.com/MemeTurboHQ'>MEMETURBO</a>. 保留所有权利</p>
           </div>
         </motion.footer>
       </div>
